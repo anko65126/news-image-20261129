@@ -114,7 +114,7 @@ STORY_GRID = [
          "headline": "SEOUL WATCHES FOR KIM CHINA TRIP",
          "deck": ("South Korea is monitoring signs of a possible "
                   "visit to China by North Korean leader Kim Jong "
-                  "Un, Seoul said on Sunday."),
+                  "Un, Seoul said on Saturday."),
          "head_size": 31},
         {"kicker": "PERU",
          "headline": "FLOODS SWAMP CITIES; 8 DIE IN CRASH",
